@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giỏ hàng – Mộc Handmade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="cart">
+<div id="site-header"></div>
+<section class="crumb"><div class="container"><h1>Giỏ hàng</h1><p><a href="index.html">Trang chủ</a> / Giỏ hàng</p></div></section>
+<div class="container">
+  <div id="cart-empty"><div style="font-size:60px">🧺</div><h2>Giỏ hàng đang trống</h2><p class="small">Hãy chọn vài món handmade xinh xắn nhé!</p><br><a href="shop-grid.html" class="btn">Đến cửa hàng</a></div>
+  <div class="cart-wrap" id="cart-wrap">
+    <div><table class="cart-table"><thead><tr><th>Sản phẩm</th><th>Giá</th><th>Số lượng</th><th>Tạm tính</th><th></th></tr></thead><tbody id="cart-body"></tbody></table>
+      <div class="cart-actions"><a href="shop-grid.html" class="btn ghost">← Tiếp tục mua sắm</a><button class="btn ghost" id="clear-cart">Xóa giỏ hàng</button></div></div>
+    <div class="box"><h3>Tổng đơn hàng</h3>
+      <form class="coupon" id="coupon-form"><input name="code" placeholder="Mã giảm giá (MOC10)"><button class="btn">Áp dụng</button></form>
+      <div class="row"><span>Tạm tính</span><b id="s-sub"></b></div><div class="row"><span>Giảm giá</span><b id="s-disc"></b></div>
+      <div class="row"><span>Phí vận chuyển</span><b id="s-ship"></b></div><div class="row total"><span>Tổng cộng</span><span id="s-total"></span></div><br>
+      <a href="checkout.html" class="btn" style="display:block;text-align:center">Tiến hành thanh toán</a></div>
+  </div>
+</div>
+
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

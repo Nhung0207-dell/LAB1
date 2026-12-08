@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thanh toán – Mộc Handmade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+<div id="site-header"></div>
+<section class="crumb"><div class="container"><h1>Thanh toán</h1><p><a href="index.html">Trang chủ</a> / Thanh toán</p></div></section>
+<div class="container co-grid">
+  <form class="box co-form" id="co-form" novalidate><h3>Thông tin giao hàng</h3>
+    <div class="two"><div class="f"><label>Họ và tên *</label><input name="fullname"><span class="err"></span></div><div class="f"><label>Số điện thoại *</label><input name="phone" inputmode="tel"><span class="err"></span></div></div>
+    <div class="f"><label>Email *</label><input name="email" type="email"><span class="err"></span></div>
+    <div class="f"><label>Tỉnh / Thành phố *</label><select name="city"><option value="">-- Chọn --</option><option>TP. Hồ Chí Minh</option><option>Hà Nội</option><option>Đà Nẵng</option><option>Cần Thơ</option><option>Tỉnh khác</option></select><span class="err"></span></div>
+    <div class="f"><label>Địa chỉ nhận hàng *</label><input name="address" placeholder="Số nhà, đường, phường/xã..."><span class="err"></span></div>
+    <div class="f"><label>Ghi chú</label><textarea name="note" rows="2" placeholder="Ví dụ: gói quà, giao giờ hành chính"></textarea></div>
+    <h3>Phương thức thanh toán</h3><div class="pay"><label><input type="radio" name="pay" checked> Thanh toán khi nhận hàng (COD)</label><label><input type="radio" name="pay"> Chuyển khoản ngân hàng</label><label><input type="radio" name="pay"> Ví điện tử</label></div>
+    <button class="btn" style="width:100%;margin-top:10px">Đặt hàng</button></form>
+  <div class="box"><h3>Đơn hàng của bạn</h3><ul id="co-items"></ul>
+    <div class="row"><span>Tạm tính</span><b id="co-sub"></b></div><div class="row"><span>Giảm giá</span><b id="co-disc"></b></div><div class="row"><span>Vận chuyển</span><b id="co-ship"></b></div><div class="row total"><span>Tổng</span><span id="co-total"></span></div></div>
+</div>
+<div class="modal" id="order-modal"><div class="box"><div class="ok">🎉</div><h3>Đặt hàng thành công!</h3><p>Mã đơn: <b id="order-code"></b></p><p>Tổng thanh toán: <b id="order-total"></b></p><p class="small">Cảm ơn bạn đã ủng hộ Mộc Handmade.</p><br><a href="index.html" class="btn">Về trang chủ</a></div></div>
+
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

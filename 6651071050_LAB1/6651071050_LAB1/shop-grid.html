@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cửa hàng – Mộc Handmade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="shop">
+<div id="site-header"></div>
+<section class="crumb"><div class="container"><h1>Cửa hàng</h1><p><a href="index.html">Trang chủ</a> / Cửa hàng</p></div></section>
+<div class="container layout">
+  <aside class="side">
+    <div><h4>Tìm kiếm</h4><form id="shop-search"><input type="search" id="shop-q" placeholder="Tên sản phẩm..."></form></div>
+    <div><h4>Danh mục</h4><div id="shop-cats"></div></div>
+    <div><h4>Giá tối đa</h4><input type="range" id="price-range" min="50000" max="400000" step="10000" value="400000"><p>Đến <b id="price-val"></b></p></div>
+    <div><label><input type="checkbox" id="only-sale"> Chỉ sản phẩm đang giảm giá</label></div>
+    <div><h4>Đang giảm giá</h4><div id="sale-list"></div></div>
+  </aside>
+  <main>
+    <div class="toolbar"><span id="shop-count"></span>
+      <select id="shop-sort" aria-label="Sắp xếp"><option value="default">Mặc định</option><option value="sold">Bán chạy</option><option value="price-asc">Giá tăng dần</option><option value="price-desc">Giá giảm dần</option><option value="name">Tên A–Z</option></select></div>
+    <div class="p-grid three" id="shop-grid"></div><div class="pager" id="pager"></div>
+  </main>
+</div>
+
+<div id="site-footer"></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
