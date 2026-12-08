@@ -1,6 +1,6 @@
-# Mộc Handmade – Website bán đồ thủ công (LAB1 Thiết kế web)
+# Mộc Handmade – Website bán đồ thủ công 
 
-Sinh viên: Nguyễn Thị Hồng Nhung – MSSV 6651071050 (làm cá nhân)
+Sinh viên: Nguyễn Thị Hồng Nhung – MSSV 6651071050 
 
 Website thương mại điện tử bán đồ thủ công (nến thơm, đồ len móc, gốm trang trí, trang sức, thiệp giấy), viết bằng HTML + CSS + JavaScript thuần, giao diện và chức năng tương đương trang mẫu Ogani. Hình ảnh là SVG tự vẽ, dữ liệu tự tạo.
 
